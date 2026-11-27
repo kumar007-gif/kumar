@@ -1,0 +1,6 @@
+{
+  "name": "CrosshairX Studio",
+  "description": "Custom BGMI crosshair designer, floating window simulator, scope auto-hide tester, and Android Kotlin project exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
